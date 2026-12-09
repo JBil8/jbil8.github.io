@@ -5,10 +5,19 @@ title: Research
 
 ## Publications
 
+### A matrix-free differentiable framework for soft elastohydrodynamic lubrication (2026)
+*arXiv*
+
+![enf2enf paper cover](/assets/img/jehls_impact_evolution.gif){: width="600px" }
+
+JAX solver for forward and inverse EHL problems, with novel prconditioning, reaching up to 268M degrees of freedom on a single Nvidia B200.
+
+[Paper PDF](https://arxiv.org/pdf/2612.11544) | [Code](https://github.com/JBil8/jehls) | [Data](https://zenodo.org/records/24936006)
+
 ### Inverse Design of Metainterfaces for Static Friction Control: Beyond the Hertzian Limit (2026)
 *Tribology Letters, vol 74, 128*
 
-![enf2enf paper cover](/assets/img/overview_inverse_design.png){: width="600px" }
+![enf2enf paper cover](/assets/img/friction_dual.gif){: width="600px" }
 
 Proved how neural networks with contact mechanics in the loop can help us engineer frictional properties of interfaces.
 

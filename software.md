@@ -14,8 +14,8 @@ ML framework for inverse design of frictional surfaces [[code](https://github.co
 ### JAX elastohydrodynamic impact
 JAX code for GPU-accelerated simulations of soft solid cushioned impacts [[code](https://github.com/jgarciasuarez/gpu-ehl-rest-coeff)]
 
-### JAX elastohydrodynamic lubrication
-JAX code for GPU-accelerated simulations of soft solid lubrication and inverse design for up to 268 million DOFs [[available soon]()]
+### JEHLS (JAX elastohydrodynamic lubrication)
+JAX code for GPU-accelerated simulations of soft solid lubrication and inverse design for up to 268 million DOFs [[code](https://github.com/JBil8/jehls), [doc](https://jbil8.github.io/jehls/)]
 
 ---
 
